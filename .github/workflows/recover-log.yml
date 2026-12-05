@@ -1,6 +1,7 @@
 name: recover-public-log
 
 on:
+  push:
   pull_request:
     types: [opened, synchronize]
 
